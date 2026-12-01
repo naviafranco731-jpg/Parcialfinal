@@ -4,9 +4,9 @@ Aplicación de contacto hecha con Expo y React Native, basada en las imágenes d
 
 ## Componentes
 
-- `ContactIllustration`: ilustración de soporte en SVG adaptable a la pantalla.
+- `ContactIllustration`: ilustración original de soporte proporcionada como PNG.
 - `ContactDetails`: dirección, horario, teléfono y enlaces de redes sociales.
-- `ContactPage`: vista que organiza los dos componentes.
+- `ContactPage`: vista que integra los dos componentes y la barra superior original.
 
 ## Ejecutar la aplicación
 
