@@ -1,25 +1,34 @@
 import React from "react";
 import { StatusBar } from "expo-status-bar";
-import { SafeAreaProvider } from "react-native-safe-area-context";
-import { StyleSheet, View } from "react-native";
+import { ScrollView, StyleSheet } from "react-native";
+import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
+import ContactDetails from "./src/components/ContactDetails";
 import ContactIllustration from "./src/components/ContactIllustration";
 
 export default function App() {
   return (
     <SafeAreaProvider>
       <StatusBar style="dark" backgroundColor="#ffffff" />
-      <View style={styles.container}>
-        <ContactIllustration />
-      </View>
+      <SafeAreaView style={styles.safeArea} edges={["top"]}>
+        <ScrollView contentContainerStyle={styles.content}>
+          <ContactIllustration />
+          <ContactDetails />
+        </ScrollView>
+      </SafeAreaView>
     </SafeAreaProvider>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  safeArea: {
     flex: 1,
-    justifyContent: "center",
-    padding: 22,
     backgroundColor: "#ffffff",
+  },
+  content: {
+    flexGrow: 1,
+    alignItems: "center",
+    paddingHorizontal: 22,
+    paddingTop: 18,
+    paddingBottom: 56,
   },
 });
